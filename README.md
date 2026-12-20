@@ -8,7 +8,7 @@ A modern, responsive Pokédex web application that uses the [PokéAPI](https://p
 
 ## 🌐 Live Demo
 
-👉 **[pokedex.viktor-wilhelm.de](https://pokedex.viktor-wilhelm.de/)**
+👉 **[pokedex.wilhelm-global.com](https://pokedex.wilhelm-global.com/)**
 
 > 💡 **Tip:** Ctrl + Click → open Live Demo in a new tab
 
@@ -221,7 +221,7 @@ python3 -m http.server 8000
 
 **Viktor Wilhelm**
 
-- 📧 Email: [hello@viktor-wilhelm.de](mailto:hello@viktor-wilhelm.de)
+- 📧 Email: [contact@wilhelm-global.com](mailto:contact@wilhelm-global.com)
 - 💼 LinkedIn: [Viktor Wilhelm](https://www.linkedin.com/in/viktor-wilhelm)
 - 💻 GitHub: [viktor-wilhelm](https://github.com/viktor-wilhelm)
 

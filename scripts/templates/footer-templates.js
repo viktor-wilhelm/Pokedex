@@ -114,7 +114,7 @@ export function createImpressumModalHTML() {
             <h3>Kontakt</h3>
             <p>
               <strong>E-Mail:</strong>
-              <a href="mailto:wilhelm.viktor78@gmail.com">wilhelm.viktor78@gmail.com</a><br />
+              <a href="mailto:contact@wilhelm-global.com">contact@wilhelm-global.com</a><br />
               <strong>Telefon:</strong>
               <a href="tel:+4917661144420">+49 176 61144420</a>
             </p>
@@ -236,7 +236,7 @@ export function createDatenschutzModalHTML() {
               Broelmannweg 18<br />
               49479 Ibbenbüren<br />
               <br />
-              E-Mail: wilhelm.viktor78@gmail.com<br />
+              E-Mail: contact@wilhelm-global.com<br />
               Telefon: +49 176 61144420
             </p>
 
