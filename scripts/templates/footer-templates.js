@@ -106,7 +106,6 @@ export function createImpressumModalHTML() {
             <h3>Angaben gemäß § 5 TMG</h3>
             <p>
               <strong>Viktor Wilhelm</strong><br />
-              Broelmannweg 18<br />
               49479 Ibbenbüren<br />
               Deutschland
             </p>
@@ -114,9 +113,7 @@ export function createImpressumModalHTML() {
             <h3>Kontakt</h3>
             <p>
               <strong>E-Mail:</strong>
-              <a href="mailto:contact@wilhelm-global.com">contact@wilhelm-global.com</a><br />
-              <strong>Telefon:</strong>
-              <a href="tel:+4917661144420">+49 176 61144420</a>
+              <a href="mailto:contact@wilhelm-global.com">contact@wilhelm-global.com</a>
             </p>
 
             <h3>Haftungsausschluss</h3>
@@ -233,11 +230,9 @@ export function createDatenschutzModalHTML() {
             </p>
             <p>
               <strong>Viktor Wilhelm</strong><br />
-              Broelmannweg 18<br />
               49479 Ibbenbüren<br />
               <br />
-              E-Mail: contact@wilhelm-global.com<br />
-              Telefon: +49 176 61144420
+              E-Mail: contact@wilhelm-global.com
             </p>
 
             <h3>4. Hosting</h3>
